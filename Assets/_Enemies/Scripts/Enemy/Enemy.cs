@@ -22,7 +22,6 @@ namespace _Enemies
             foreach (PropertyInfo property in typeof(T).GetProperties())
             {
                 _output.text += property.Name + ": " + property.GetValue(_enemySettings) + "\n";
-                //_output.text += property.Name + ": " + property.GetValue(this) + "\n";
             }
         }
     }

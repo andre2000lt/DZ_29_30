@@ -19,7 +19,7 @@ namespace _Enemies
         {
             if (settingsList.Count == 0)
             {
-                Debug.LogError("No Ork settings found");
+                Debug.LogError("No settings found");
             }
 
             for (int i = 0; i < CountOfSameTypeEnemies; i++)
